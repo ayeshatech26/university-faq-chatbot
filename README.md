@@ -1,6 +1,6 @@
- University FAQ Chatbot 🎓
-
-This is a simple FAQ chatbot built using Python and Streamlit.
+## University FAQ Chatbot 🎓
+https://github.com/ayeshatech26/university-faq-chatbot
+##This is a simple FAQ chatbot built using Python and Streamlit.
 
 Features:
 - University information chatbot
